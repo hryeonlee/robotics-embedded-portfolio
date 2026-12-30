@@ -27,6 +27,7 @@
 |---|---|
 | i-HARBOR (i-CAPS 국제 공동 캡스톤, Team 17 팀장) | Raspberry Pi 5 OS·SSH·VNC 환경 구성, Flask + gpiozero로 서보 1개·LED 웹 제어 기능 구현·동작 확인, 구현 내용을 발표 자료에 수록 |
 | 진동 에너지 하베스팅 (창의공학설계) | Arduino A/D 0.1초 측정·시리얼 기록 코드와 MATLAB 코일 권선 길이·저항 계산 코드 작성. 별도 오실로스코프 측정: 손으로 흔든 정류 전 코일 출력의 커서 기준 피크 간 최대 약 14.1 V. 정류·평활 보드 제작 및 Arduino 측정 회로 연결(배터리 충전 회로 미구현) |
+| ROS 2 Humble 미니 노드 (개인 실습, 2026.12) | 6족 랜딩기어의 압력센서 정지 로직을 ROS 2 노드 2개와 순수 함수로 다시 구현(가상 센서값, 실물 하드웨어 미연결). 로컬 Docker 빌드·노드 간 통신 확인, pytest 경계값 22건 통과 → [ros2-fsr-leg-mininode](https://github.com/hryeonlee/ros2-fsr-leg-mininode) |
 
 ---
 
